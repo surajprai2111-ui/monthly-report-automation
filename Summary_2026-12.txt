@@ -1,0 +1,6 @@
+Report month: 2026-12
+Total work orders: 185 (-14% vs 2026-11).
+SLA compliance across all sites: 64.3% (was 60.9% in 2026-11).
+Lowest SLA compliance: Mumbai BKC Office at 59.6%.
+Open tickets at month end: 14.
+Highest-cost category: HVAC (INR 156,110).
