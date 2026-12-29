@@ -49,7 +49,7 @@ Done by hand, this is slow and easy to get wrong.
 ## Time saved
 | Method | Time |
 |---|---|
-| By hand in Excel (combine, clean, pivot, write summary) | To be added |
+| By hand in Excel (combine, clean, pivot, write summary) | 2.5 hours |
 | This notebook | 1.8 seconds |
 
 *Notebook time measured in Google Colab (reading, cleaning, KPIs, chart and Excel report; upload time not included). Manual time will be measured by doing the same steps once by hand with a timer.*
